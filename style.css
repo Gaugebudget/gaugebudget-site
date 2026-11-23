@@ -41,3 +41,11 @@ figcaption{color:var(--muted);font-size:15px;margin-top:6px}
 .needs .sub{font-size:15px}
 #light,#full,#preview{scroll-margin-top:12px}
 .shot:has(.ph){display:none}
+.flow{display:flex;flex-direction:column;gap:6px}
+.frow{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.fbox{border:2px solid var(--teal);border-radius:8px;padding:10px 12px;background:var(--card);min-width:0}
+.fbox.dashed{border-style:dashed}
+.fbox h3{margin:0 0 4px;color:var(--link);font-size:17px}
+.fbox p{margin:0;font-size:15px}
+.farrow{text-align:center;color:var(--teal);font-size:20px;line-height:1}
+.fnote{text-align:center;color:var(--muted);font-size:14px;margin:2px 0}
