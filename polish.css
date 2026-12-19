@@ -1,0 +1,18 @@
+/* OPTION A: same deeper teal colors, polish only */
+:root{--wrap:1280px}
+.band,.hero,.ctaband,.pagehead,main.doc,main.wide{padding-left:max(var(--gut),calc((100% - var(--wrap))/2));padding-right:max(var(--gut),calc((100% - var(--wrap))/2))}
+.topin,footer{padding-left:max(var(--gut),calc((100% - var(--wrap))/2));padding-right:max(var(--gut),calc((100% - var(--wrap))/2))}
+.btn,.soon,.topin nav a.cta{border-radius:8px}
+.tile,.need,.step,.ed,.box,.card,.preview,.compare{border-radius:12px;box-shadow:0 6px 20px rgba(15,92,99,.10)}
+.tile,.need,.tipgrid .card{border-top-width:1px;border-top-color:var(--line);position:relative;overflow:hidden}
+.tile:before,.need:before{content:"";position:absolute;left:0;top:0;right:0;height:5px;background:linear-gradient(90deg,var(--teal),var(--tealHi))}
+.frame{border-radius:12px}
+.step:before{border-radius:50%}
+.badge,.pill,.chips span{border-radius:999px}
+.band h2{font-size:clamp(30px,3vw,42px)}
+.lead{color:#2f4649}
+.tile h3,.need h3{color:var(--teal)}
+.hero{padding-top:84px;padding-bottom:110px}
+.heroimg .frame{box-shadow:0 40px 90px rgba(0,0,0,.35)}
+.ed .fbody,.fbody{background:#fff}
+:root{--gold:#E9C46A}
