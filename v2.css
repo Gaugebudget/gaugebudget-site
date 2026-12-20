@@ -139,3 +139,5 @@ body{background:
  linear-gradient(118deg,rgba(255,255,255,0) 15%,rgba(255,255,255,.8) 28%,rgba(255,255,255,0) 40%,rgba(255,255,255,0) 60%,rgba(255,255,255,.6) 72%,rgba(255,255,255,0) 84%),
  linear-gradient(150deg,#f5e7c3 0%,#fef6df 20%,#e9d5a3 42%,#fdf3d5 62%,#e6d099 82%,#f5e7c3 100%)}
 .sbox,.need,.tile{border-top-color:var(--teal)}
+.prevstrip .pphone{margin:-2px 0 2px;font-size:13px;line-height:1.35;color:var(--muted);max-width:230px;white-space:normal;text-align:center}
+@media(max-width:760px){.prevstrip .pphone{max-width:none}}
