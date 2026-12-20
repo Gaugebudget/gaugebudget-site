@@ -128,3 +128,14 @@ main.doc.pgrid .c2{columns:2 340px;column-gap:40px}
 main.doc.pgrid .c2 h3{break-after:avoid}
 main.doc.pgrid .c2 li,main.doc.pgrid .c2 p{break-inside:avoid}
 main.doc.pgrid .c2>:first-child{margin-top:0}
+
+/* Champagne gold shine background (Mark 12-20, F2) */
+.ed,.box,.step,.need,.tile,.sbox,.card,.prevstrip{background:#fff}
+section.band:not(.phoneband):not(.beta):not(.tipsband):not(.ctaband){background:transparent}
+main.doc,main.wide{background:transparent}
+body{background-size:100% 100%!important;background-repeat:no-repeat!important;min-height:100vh}
+:root{--line:#e3cf98}
+body{background:
+ linear-gradient(118deg,rgba(255,255,255,0) 15%,rgba(255,255,255,.8) 28%,rgba(255,255,255,0) 40%,rgba(255,255,255,0) 60%,rgba(255,255,255,.6) 72%,rgba(255,255,255,0) 84%),
+ linear-gradient(150deg,#f5e7c3 0%,#fef6df 20%,#e9d5a3 42%,#fdf3d5 62%,#e6d099 82%,#f5e7c3 100%)}
+.sbox,.need,.tile{border-top-color:var(--teal)}
