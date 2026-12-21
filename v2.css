@@ -152,3 +152,10 @@ body{background:
 .bmsg{margin:0;padding:12px 14px;border-radius:8px;font-weight:600}
 .bmsg.ok{background:#e6f4ea;border:1.5px solid #3c9a5f}.bmsg.err{background:#fde8e2;border:1.5px solid #e07050}
 @media(max-width:760px){.bf2{flex-direction:column}.bform .btn{align-self:stretch}}
+/* demo video under the headline (Mark 12-21) */
+.videoband{text-align:center;padding-top:56px;padding-bottom:56px}
+.videoband h2{margin-bottom:22px}
+.vidwrap{max-width:1000px;margin:0 auto;border-radius:14px;overflow:hidden;background:#0b474d;box-shadow:0 14px 40px rgba(15,92,99,.25)}
+.vidwrap video{display:block;width:100%;height:auto;aspect-ratio:16/9}
+.vbtns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+@media(max-width:760px){.videoband{padding-top:40px;padding-bottom:40px}.vbtns .btn{flex:1 1 100%;text-align:center}}
